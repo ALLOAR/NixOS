@@ -9,10 +9,11 @@
   # Настройки для NVIDIA
   hardware.nvidia = {
     modesetting.enable = true;        # Включаем режимы работы NVIDIA
-    open = false;                     # Используем проприетарные драйвера NVIDIA
     nvidiaSettings = true;            # Включаем поддержку настройки через nvidia-settings
-    package = config.boot.kernelPackages.nvidiaPackages.stable; # Используем стабильный пакет NVIDIA
+#    package = config.boot.kernelPackages.nvidiaPackages.stable; # Используем стабильный пакет NVIDIA
     powerManagement.enable = true;    # Включаем управление энергопотреблением
+    package = config.boot.kernelPackages.nvidiaPackages.legacy_580;
+	open = false;
   };
 
   # Отключаем Nouveau (открытый драйвер NVIDIA)
