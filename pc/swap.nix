@@ -13,8 +13,7 @@ swapDevices = [{
 }];
 
 # Hybernate stuff
-#boot.resumeDevice = "/dev/disk/by-uuid/dc489b50-1912-4858-af96-547dfddfc754";
-#boot.kernelParams = [ "resume_offset=51611648" ];
-#boot.initrd.systemd.enable = true; # если ещё не включён
+boot.resumeDevice = "/dev/disk/by-uuid/551e4640-086f-48b7-b0d0-ccca4b865451";
+boot.kernelParams = [ "resume_offset=4306944" ];
 
 }
